@@ -40,6 +40,11 @@ src/main/resources/application-prod.properties
 # ===============================
 *.log
 
+# Build folders
+/target
+/dist
+*.jar
+
 
 ### NetBeans ###
 /nbproject/private/
